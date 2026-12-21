@@ -28,7 +28,7 @@
     "jpeg-js": "0.4.4",
     "jsonpath-plus": "^11.2.1",
     "openid-client": "6.8.8",
-    "papaparse": "^5.7.0",
+    "papaparse": "^5.7.2",
     "pg": "8.23.1",
     "pngjs": "7.0.0",
     "ws": "^8.22.0",
